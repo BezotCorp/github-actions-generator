@@ -1,0 +1,2 @@
+- name: Standardizer
+  run: standardizer check

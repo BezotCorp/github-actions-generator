@@ -1,0 +1,13 @@
+name: Global Orchestrator
+
+on:
+  pull_request:
+    branches:
+      - dev
+      - main
+
+jobs:
+  ci:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/worker-ci.yml

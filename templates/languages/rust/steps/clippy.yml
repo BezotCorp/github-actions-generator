@@ -1,0 +1,2 @@
+- name: Clippy
+  run: cargo clippy --locked --all-targets -- -D warnings

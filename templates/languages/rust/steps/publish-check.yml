@@ -1,0 +1,2 @@
+- name: Check crate publication
+  run: cargo publish --dry-run --locked

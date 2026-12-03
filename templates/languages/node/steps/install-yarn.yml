@@ -1,0 +1,4 @@
+- name: Enable Corepack
+  run: |
+    npm install --global corepack
+    corepack enable

@@ -1,0 +1,2 @@
+- name: Lint
+  run: <<@ package_manager @>> run lint
